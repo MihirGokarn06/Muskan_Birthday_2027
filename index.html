@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Happy 23rd Birthday, Muskan! 🐱</title>
+<title>Happy 24rd Birthday, Muskan! 🐱</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chewy&family=Patrick+Hand&display=swap">
 <style>
 :root{--bg:#ffe3ee;--ink:#2b2230;--pink:#ff8fb8;--yellow:#ffe27a;--sky:#a5dcff;--mint:#aeeacb;--lilac:#d2c1ff;--orange:#ff9a3c;--paper:#fffaf3;--dot:rgba(255,143,184,.35);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -158,13 +158,13 @@ const PHOTOS = [
 ];
 /* ============================================================ */
 const NAME="Muskan";
-const HEADING="Happy 23rd, my favourite person";
+const HEADING="Happy 24th, my favourite person";
 const NOTES=["Happy birthday to my favourite stalker! This year’s IV is genuinely going to be SOOO boring without you following me around. Who am I supposed to be stalked by now?? 😔","Your biggest achievement at 23 should be continuing to stalk me with the same dedication. Please don’t let your standards drop. 😤❤️","Happy 23rd birthday to the girl who stole my heart and refuses to pay rent. Please continue living there forever. Thank you. Love, your biggest fan. 💋","You’re 23 now, which means you’re officially 23 years of being cute and 23 years of giving me unnecessary stress. I LOVE YOUUU.","If I could make one birthday wish for you, it would be that you get to see yourself the way I see you. You’d understand just how incredibly special you are to me. Happy 23rd, my pretty girl. 🥺"];
-const MESSAGE="Happiesttt 23rd birthdayyyyy, my Muskuuuuu!! ❤️\n\nMy prettiest, cutest, most annoying little human. I hope this year brings you all the happiness, love, success and magic you deserve. I hope you keep smiling that beautiful smile and keep being the goofy, adorable little menace that I fell in love with.\n\nI wish I could freeze all our happy moments and keep making a million more with you. Thank you for being YOU, for making my life a little crazier and a whole lot sweeter.\n\nI love you to the moon, back and probably to the nearest McDonald’s too. Never forget that you’re my only favourite girl, my favourite notification and my forever Muskuu.\n\nAlso, here’s to hoping you finally grow tall one day HAHAHAHA. (No, you’re not gonna, shorty. Muhehehehe.)\n\nHappy birthday, babyyyy! Now come collect your unlimited hugs and kisses. 💋\n\n— Mihir";const MESSAGE_OLD="Muskan,\n\nI wanted to give you something that is as silly and warm as you make my days.\n\n(Mihir: write your real message here. This is the part she has been unlocking all along.)\n\nHappy birthday. I love you.\n\n— Mihir";
+const MESSAGE="Happiesttt 24th birthdayyyyy, my Muskuuuuu!! ❤️\n\nMy prettiest, cutest, most annoying little human. I hope this year brings you all the happiness, love, success and magic you deserve. I hope you keep smiling that beautiful smile and keep being the goofy, adorable little menace that I fell in love with.\n\nI wish I could freeze all our happy moments and keep making a million more with you. Thank you for being YOU, for making my life a little crazier and a whole lot sweeter.\n\nI love you to the moon, back and probably to the nearest McDonald’s too. Never forget that you’re my only favourite girl, my favourite notification and my forever Muskuu.\n\nAlso, here’s to hoping you finally grow tall one day HAHAHAHA. (No, you’re not gonna, shorty. Muhehehehe.)\n\nHappy birthday, babyyyy! Now come collect your unlimited hugs and kisses. 💋\n\n— Mihir";const MESSAGE_OLD="Muskan,\n\nI wanted to give you something that is as silly and warm as you make my days.\n\n(Mihir: write your real message here. This is the part she has been unlocking all along.)\n\nHappy birthday. I love you.\n\n— Mihir";
 const QUIZ=[
  {q:"Who is the cutest person in this room?",a:["Mihir’s reflection","Muskan","The orange cat"],c:1},
  {q:"Mihir’s favourite human is…",a:["The delivery guy","Muskan","The WiFi router"],c:1},
- {q:"What does a 23 year old queen deserve today?",a:["Cake. Lots of it.","A nap","Both, obviously"],c:2}];
+ {q:"What does a 24 year old queen deserve today?",a:["Cake. Lots of it.","A nap","Both, obviously"],c:2}];
 /* =================== */
 const $=s=>document.querySelector(s);
 const cols=["#ff8fb8","#ffe27a","#a5dcff","#aeeacb","#d2c1ff","#ffb26b"];
@@ -218,7 +218,7 @@ function end(){run=0;clearInterval(iv);hs.forEach(b=>{b.textContent="🕳️";b.
 for(let i=0;i<9;i++){const b=document.createElement("button");b.textContent="🕳️";b.setAttribute("aria-label","hole");b.style.cssText="font-size:34px;padding:8px;background:#ffc2da";hs.push(b);b.onclick=()=>{if(b.dataset.c){b.textContent="💥";b.dataset.c="";sc++;$("#s5").textContent="Boops "+sc+"/8";if(sc>=8&&run){end();win(4,"Boop champion! 🐾")}}};$("#holes").appendChild(b)}
 $("#wgo").onclick=()=>{if(run||done[4])return;sc=0;tm=0;run=1;$("#s5").textContent="Boops 0/8";iv=setInterval(()=>{hs.forEach(b=>{b.textContent="🕳️";b.dataset.c=""});const b=hs[Math.floor(Math.random()*9)];b.textContent=Math.random()<.5?"🐱":"🐈‍⬛";b.dataset.c=1;if(++tm>28){end();if(!done[4])$("#s5").textContent="Missed some. Hit Start again."}},750)}}
 /* extra chaos */
-{const L=["Cutest menace ever 💖","Stalker of the year 🏆","Certified rent-free resident 🏠","Unlimited hugs loaded 🤗","Future tall person (nope) 😌","23 and still the prettiest 🎀"];let k=0,g=0;
+{const L=["Cutest menace ever 💖","Stalker of the year 🏆","Certified rent-free resident 🏠","Unlimited hugs loaded 🤗","Future tall person (nope) 😌","24 and still the prettiest 🎀"];let k=0,g=0;
 $("#comp").onclick=()=>{$("#cout").textContent=L[k++%L.length];confetti(10)};
 $("#grow").onclick=()=>{g+=20;$("#bar").style.height=Math.min(g,100)+"%";$("#gs").textContent=g<100?"Growing… 📈":"Maximum height reached. Still short 😌";if(g>=100)setTimeout(()=>{g=0;$("#bar").style.height="20%"},1800)}}
 </script></body></html>
