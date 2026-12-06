@@ -88,7 +88,7 @@ footer{text-align:center;margin-top:50px}
 <div class="bunting" id="bunt"></div>
 <main>
 <header class="hero">
-<div class="title cut" id="t1" aria-label="Happy 23rd"></div>
+<div class="title cut" id="t1" aria-label="Happy 24th"></div>
 <div class="title cut" id="t2" aria-label="Muskan!"></div>
 <p class="sub">I made you a tiny corner of the internet. Two cats, photos, five games, a few memes, and one secret letter at the very end. Click anything. Everything is clickable. 💖</p>
 <div class="cats">
@@ -159,7 +159,7 @@ const PHOTOS = [
 /* ============================================================ */
 const NAME="Muskan";
 const HEADING="Happy 24th, my favourite person";
-const NOTES=["Happy birthday to my favourite stalker! This year’s IV is genuinely going to be SOOO boring without you following me around. Who am I supposed to be stalked by now?? 😔","Your biggest achievement at 23 should be continuing to stalk me with the same dedication. Please don’t let your standards drop. 😤❤️","Happy 23rd birthday to the girl who stole my heart and refuses to pay rent. Please continue living there forever. Thank you. Love, your biggest fan. 💋","You’re 23 now, which means you’re officially 23 years of being cute and 23 years of giving me unnecessary stress. I LOVE YOUUU.","If I could make one birthday wish for you, it would be that you get to see yourself the way I see you. You’d understand just how incredibly special you are to me. Happy 23rd, my pretty girl. 🥺"];
+const NOTES=["Happy birthday to my favourite stalker! This year’s IV is genuinely going to be SOOO boring without you following me around. Who am I supposed to be stalked by now?? 😔","Your biggest achievement at 23 should be continuing to stalk me with the same dedication. Please don’t let your standards drop. 😤❤️","Happy 24th birthday to the girl who stole my heart and refuses to pay rent. Please continue living there forever. Thank you. Love, your biggest fan. 💋","You’re 23 now, which means you’re officially 23 years of being cute and 23 years of giving me unnecessary stress. I LOVE YOUUU.","If I could make one birthday wish for you, it would be that you get to see yourself the way I see you. You’d understand just how incredibly special you are to me. Happy 24th, my pretty girl. 🥺"];
 const MESSAGE="Happiesttt 24th birthdayyyyy, my Muskuuuuu!! ❤️\n\nMy prettiest, cutest, most annoying little human. I hope this year brings you all the happiness, love, success and magic you deserve. I hope you keep smiling that beautiful smile and keep being the goofy, adorable little menace that I fell in love with.\n\nI wish I could freeze all our happy moments and keep making a million more with you. Thank you for being YOU, for making my life a little crazier and a whole lot sweeter.\n\nI love you to the moon, back and probably to the nearest McDonald’s too. Never forget that you’re my only favourite girl, my favourite notification and my forever Muskuu.\n\nAlso, here’s to hoping you finally grow tall one day HAHAHAHA. (No, you’re not gonna, shorty. Muhehehehe.)\n\nHappy birthday, babyyyy! Now come collect your unlimited hugs and kisses. 💋\n\n— Mihir";const MESSAGE_OLD="Muskan,\n\nI wanted to give you something that is as silly and warm as you make my days.\n\n(Mihir: write your real message here. This is the part she has been unlocking all along.)\n\nHappy birthday. I love you.\n\n— Mihir";
 const QUIZ=[
  {q:"Who is the cutest person in this room?",a:["Mihir’s reflection","Muskan","The orange cat"],c:1},
@@ -169,7 +169,7 @@ const QUIZ=[
 const $=s=>document.querySelector(s);
 const cols=["#ff8fb8","#ffe27a","#a5dcff","#aeeacb","#d2c1ff","#ffb26b"];
 function letters(el,txt,off){[...txt].forEach((ch,i)=>{const b=document.createElement("b");if(ch===" "){b.className="sp";b.style.background="none"}else{b.textContent=ch;b.style.background=cols[(i+off)%6];b.style.transform="rotate("+(((i*7+off*3)%9)-4)+"deg)"}el.appendChild(b)})}
-letters($("#t1"),"Happy 23rd",0);letters($("#t2"),NAME+"!",2);
+letters($("#t1"),"Happy 24th",0);letters($("#t2"),NAME+"!",2);
 for(let i=0;i<12;i++){const s=document.createElement("i");s.style.background=cols[i%6];s.style.animationDelay=i*60+"ms";$("#bunt").appendChild(s)}
 const lines=["Mrrp! Happy birthday!","The black one is plotting cake theft.","I am the orange one. I have one brain cell. It loves you.","Purrrrr 🧡","Did someone say tuna and cake?","Treat inspection in progress."];
 let li=0;document.querySelectorAll(".cat").forEach(c=>{const f=()=>{$("#bub").textContent=lines[li++%lines.length]};c.onclick=f;c.onkeydown=e=>{if(e.key==="Enter"||e.key===" ")f()}});
